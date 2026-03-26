@@ -64,13 +64,13 @@ def run_audit():
         print(report)
         print("="*50)
 
-        # Feature: Automatic Fixing
+        
         fix_choice = input("\nWould you like Scribe to generate a fixed version of this file? (y/n): ")
         if fix_choice.lower() == 'y':
             print("🛠️  Generating optimized code...")
             fixed_code = generate_fix(source_code)
             
-            # Save the fixed version
+        
             new_filename = f"fixed_{os.path.basename(file_path)}"
             with open(new_filename, "w") as f:
                 f.write(fixed_code)
